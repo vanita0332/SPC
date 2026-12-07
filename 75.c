@@ -1,16 +1,11 @@
+/*
+Write a C program that:
+1. Accepts study hours for 7 days.
+2. Finds the longest consecutive streak of days on which they studied at least 2 hours.
+3. Displays the length of that streak.
+*/
 #include<stdio.h>
 int main()
 {
-    int n,i,j;
-    printf("enter the no. of rows: ");
-    scanf("%d", &n);
-    for (i=1; i<=n; i++)
-    {
-       for (j=1; j<=i; j++)
-       {
-           printf("*");           
-       }
-       printf("\n");
-    }
-        return 0;
+    
 }

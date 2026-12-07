@@ -1,14 +1,22 @@
+/*
+Given two integers A and B, count how many numbers in that range have an even digit sum.
+*/
 #include<stdio.h>
 int main()
 {
-    int n, count=0, digit, rev=0;
-    scanf("%d", &n);
-    for(; n>0; n=n/10)
+    int a,digit,count=0,b,i;
+    scanf("%d %d",&a,&b);
+    for(i=a;i<=b;i++)
     {
-        digit=n%10;
-        count ++; 
-        rev = rev*10 +digit;
+        int temp=i;
+        int sum=0;
+        for(;temp>0;temp=temp/10)
+        {
+            digit=temp%10;
+            sum=sum+digit;
+        }
+        if(sum%2==0)
+        count++;
     }
-    printf("no. of digits: %d\n", count);
-    printf("%d", rev);
+    printf("%d",count);
 }
